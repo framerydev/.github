@@ -1,5 +1,3 @@
-# [xxx-123] Title of your PR
-
 ## 🔗 Context
 - **Jira Ticket:*
 - **Related Build:** (optional)
@@ -18,11 +16,16 @@
 ### check one only
 
 - [ ] Fully done by ai
+- [ ] Designed by a human implemented by ai
 - [ ] Partially done by ai
 - [ ] Carefully done by a human in an editor (with or without AI assistance)
 
 ## 🧪 Testing done already
-- [ ] Tested end-to-end in the intended operating environment (actual pod / target hardware). (If not, done explain why not.)
+- [ ] Tested end-to-end in the intended operating environment
+- [ ] Tested locally
+- [ ] Tested on the production tester setup
+
+### Testing challenges and instructions
 
 
 ## 📣 Review urgency & follow-up
